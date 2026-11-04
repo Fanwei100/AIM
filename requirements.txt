@@ -1,0 +1,45 @@
+# AIM — Python dependencies (Python 3.11). Install with:  pip install -r requirements.txt
+# System dependency: ffmpeg (audio/video clipping and temporal compression), e.g. `brew install ffmpeg`
+# or `sudo apt-get install ffmpeg`.
+
+# ----- Core / tables -----
+numpy>=1.26
+pandas>=2.1,<3
+scipy>=1.11
+scikit-learn>=1.4
+joblib>=1.3
+tqdm>=4.66
+
+# ----- Router models -----
+catboost>=1.2
+lightgbm>=4.3
+xgboost>=2.0
+
+# ----- Analyses (SHAP, figures) -----
+shap>=0.44
+matplotlib>=3.8
+
+# ----- LLM backends -----
+google-genai>=1.0,<2          # Gemini 2.5 Flash
+openai>=1.40                  # GPT-5.4-nano (cross-backbone study; optional)
+python-dotenv>=1.0
+
+# ----- Encoders (routing features) -----
+torch>=2.2
+torchvision>=0.17
+transformers>=4.41            # CLIP ViT-B/32, wav2vec2-base
+sentence-transformers>=2.7    # all-MiniLM-L6-v2
+fvcore>=0.1.5.post20221221    # X3D-M via torch.hub (facebookresearch/pytorchvideo)
+iopath>=0.1.10
+
+# ----- Media I/O -----
+pillow>=10.2
+soundfile>=0.12
+librosa>=0.10
+av>=11.0                      # video decoding
+opencv-python>=4.8            # video decoding fallback
+
+# ----- Datasets -----
+datasets>=2.18
+huggingface_hub>=0.22
+pyarrow>=14.0                 # Video-MME parquet files

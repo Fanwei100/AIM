@@ -1,0 +1,14 @@
+# Create with:   conda env create -f environment.yml
+# Activate with: conda activate aim
+name: aim
+
+channels:
+  - pytorch
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - ffmpeg                 # audio/video clipping and temporal compression
+  - pip:
+      - -r requirements.txt

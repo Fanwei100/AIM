@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the AIM paper."
+title: "AIM: Adaptive Interaction in Multi-Agent Debate for Multimodal LLM Inference"
+type: software
+license: GPL-3.0-only
+authors:
+  - family-names: Fan
+    given-names: Wei
+    affiliation: Virginia Tech
+  - family-names: Yoon
+    given-names: JinYi
+    affiliation: Inha University
+  - family-names: Ji
+    given-names: Bo
+    affiliation: Virginia Tech
+preferred-citation:
+  type: conference-paper
+  title: "AIM: Adaptive Interaction in Multi-Agent Debate for Multimodal LLM Inference"
+  authors:
+    - family-names: Fan
+      given-names: Wei
+    - family-names: Yoon
+      given-names: JinYi
+    - family-names: Ji
+      given-names: Bo
+  collection-title: "Advances in Neural Information Processing Systems (NeurIPS)"
+  conference:
+    name: "The 40th Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  year: 2026

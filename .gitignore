@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------
+# Secrets — never commit API keys (use .env; see .env.example)
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+MAD/Creds/*.local.py
+MAD/Creds/secrets*.py
+
+# ---------------------------------------------------------------
+# Data, LLM outputs and trained artefacts (large and/or licensed)
+# ---------------------------------------------------------------
+data/
+DataSet/
+MADResults/
+outputs/
+Outputs/
+models/
+**/Data/
+**/Models/
+**/cache/
+**/Cache/
+**/runs/
+*.xlsx
+*.xls
+*.csv
+*.joblib
+*.pkl
+*.npy
+*.npz
+*.pt
+*.pth
+*.cbm
+*.parquet
+*.wav
+*.mp3
+*.flac
+*.mp4
+*.avi
+*.mkv
+catboost_info/
+lightning_logs/
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.mypy_cache/
+
+# ---------------------------------------------------------------
+# OS / editors
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+*.swp
