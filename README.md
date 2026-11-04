@@ -94,16 +94,7 @@ All datasets live under `$AIM_DATA_ROOT/<VQA|AQA|VideoQA>/<Dataset>`; the docstr
 
 ## 🛠️ Running AIM
 
-```mermaid
-flowchart LR
-    A["phase1<br/>structured baseline"] --> B["debate<br/>7 fixed combinations"]
-    B --> C["aggregate<br/>instance tables"]
-    C --> D["train<br/>router (auxiliary data)"]
-    D --> E["evaluate<br/>benchmarks"]
-    D --> F["route + debate<br/>online AIM"]
-```
-
-All stages run through [`main.py`](main.py) (`python main.py <stage> --help` lists the options). Example for VQA (Audio-QA and Video-QA are identical with their datasets and `--family audio|video`):
+Each stage of the pipeline is a subcommand of [`main.py`](main.py), and `python main.py <stage> --help` lists its options. The steps below use VQA as the example; for Audio-QA and Video-QA, replace the datasets with theirs and set `--family audio` or `--family video`.
 
 **1 — Router training data** (auxiliary datasets; one Phase-1 call per instance, then the debate under each of the seven combinations):
 
